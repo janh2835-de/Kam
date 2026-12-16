@@ -6,14 +6,16 @@ Die App benötigt keine Berechtigungen und fordert keine Netzwerkverbindung an.
 
 ## APK automatisch bauen (ohne Android Studio auf deinem PC)
 
-1. Entpacke dieses ZIP.
-2. Erstelle auf GitHub ein neues Repository (z. B. `Kaminwaechter`).
-3. Lade den gesamten Inhalt dieses Ordners in das Repository hoch und committe ihn auf `main`.
-4. Öffne im Repository den Reiter **Actions**.
-5. Wähle **Build Kaminwaechter APK** und starte **Run workflow** (oder warte nach dem Push).
-6. Öffne den abgeschlossenen Workflow-Lauf. Unter **Artifacts** findest du `Kaminwaechter-Android-APK`.
-7. Lade das Artifact herunter, entpacke es und installiere `app-debug.apk` auf deinem Xiaomi.
+1. Lade dieses Repository auf GitHub hoch und committe es auf `main`.
+2. Öffne im Repository den Reiter **Actions**.
+3. Wähle **Build Kaminwaechter APK** und starte **Run workflow** (oder warte nach dem Push).
+4. Öffne den abgeschlossenen Workflow-Lauf. Unter **Artifacts** findest du `Kaminwaechter-Android-APK`.
+5. Lade das Artifact herunter, entpacke es und installiere `app-debug.apk` auf deinem Xiaomi.
    Falls Android fragt, erlaube Chrome/Dateimanager die Installation unbekannter Apps.
+
+## JVM-Tests
+
+Die Android-Wrapper-Tests laufen mit `gradle testDebugUnitTest`.
 
 ## Technische Daten
 - App-Name: Kaminwächter
