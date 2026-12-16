@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Kaminwächter – Feuerstellen-Simulator",
+  "short_name": "Kaminwächter",
+  "description": "Ein realistischer Feuerstellen- und Ofen-Simulator für dein Handy.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171311",
+  "theme_color": "#171311",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
